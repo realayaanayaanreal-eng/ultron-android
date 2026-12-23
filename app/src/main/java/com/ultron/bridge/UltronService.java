@@ -7,7 +7,7 @@ public class UltronService extends Service {
     File dir = new File("/sdcard/ultron"), pFile = new File(dir, "next_prompt.txt"), sFile = new File(dir, "speak_now.txt");
     @Override public void onCreate() {
         super.onCreate(); dir.mkdirs(); startForeground(1, notif());
-        tts = new TextToSpeech(this, s -> { if (s == TextToSpeech.SUCCESS) tts.setLanguage(new Locale("hi","IN")); });
+        tts = new TextToSpeech(this, new android.speech.tts.TextToSpeech.OnInitListener() { @Override public void onInit(int s) { if (s == TextToSpeech.SUCCESS) tts.setLanguage(new Locale("hi","IN")); } });
         h.post(pollSpeak); h.post(listen);
     }
     Runnable pollSpeak = new Runnable() { public void run() {
