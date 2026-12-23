@@ -34,7 +34,7 @@ jobs:
           echo "[3/6] Compiling Java sources..."
           javac -source 8 -target 8 -bootclasspath "$SDK_JAR" \
             -classpath "app/libs/onnxruntime-android.jar" \
-            -d "$OUT/classes" "$OUT/generated/com/ultron/assistant/R.java" \
+            -Xdiags:verbose -d "$OUT/classes" "$OUT/generated/com/ultron/assistant/R.java" \
             $(find app/src/main/java -name '*.java' -type f)
 
           echo "[4/6] Creating DEX..."
