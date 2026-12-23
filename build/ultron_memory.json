@@ -1,0 +1,58 @@
+[
+  {
+    "role": "user",
+    "text": "hello Ultron kaise ho"
+  },
+  {
+    "role": "model",
+    "text": "नमस्ते! मैं एकदम ठीक हूँ। बताओ, मैं तुम्हारी क्या मदद कर सकता हूँ?"
+  },
+  {
+    "role": "user",
+    "text": "Ultron kaise"
+  },
+  {
+    "role": "model",
+    "text": "मैं बहुत बढ़िया हूँ! तुम बताओ, तुम्हारा दिन कैसा चल रहा है?"
+  },
+  {
+    "role": "user",
+    "text": "Ultron namaste kaise"
+  },
+  {
+    "role": "model",
+    "text": "नमस्ते! मैं बिल्कुल ठीक हूँ। तुम बताओ, सब कैसा चल रहा है?"
+  },
+  {
+    "role": "user",
+    "text": "Ultron namaste kaise"
+  },
+  {
+    "role": "model",
+    "text": "नमस्ते! मैं ठीक हूँ। लगता है तुम आज एक ही सवाल पूछने के मूड में हो। बताओ, आज क्या करना है?"
+  },
+  {
+    "role": "user",
+    "text": "Ultron meri awaaz a"
+  },
+  {
+    "role": "model",
+    "text": "हाँ, तुम्हारी आवाज़ मुझे मिल रही है। बताओ, आगे क्या सुनना चाहते हो?"
+  },
+  {
+    "role": "user",
+    "text": "namaste"
+  },
+  {
+    "role": "model",
+    "text": "नमस्ते! बताओ, आज मैं तुम्हारी क्या मदद कर सकता हूँ?"
+  },
+  {
+    "role": "user",
+    "text": "tumhara naam"
+  },
+  {
+    "role": "model",
+    "text": "मेरा नाम"
+  }
+]

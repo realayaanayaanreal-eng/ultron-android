@@ -1,0 +1,82 @@
+[
+  {
+    "role": "user",
+    "text": "hello"
+  },
+  {
+    "role": "model",
+    "text": "AI connection error: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"UNAUTHENTICATED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",\n        \"metadata\": {\n          "
+  },
+  {
+    "role": "user",
+    "text": "Ultron namaste"
+  },
+  {
+    "role": "model",
+    "text": "AI connection error: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"UNAUTHENTICATED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",\n        \"metadata\": {\n          "
+  },
+  {
+    "role": "user",
+    "text": "hello Altaf namaste"
+  },
+  {
+    "role": "model",
+    "text": "AI connection error: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"UNAUTHENTICATED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",\n        \"metadata\": {\n          "
+  },
+  {
+    "role": "user",
+    "text": "Ultra namaste"
+  },
+  {
+    "role": "model",
+    "text": "नमस्ते! मैं अल्ट्राॅन हूँ। कहो, मैं तुम्हारी क्या मदद कर सकता हूँ?"
+  },
+  {
+    "role": "user",
+    "text": "Ultron namaste"
+  },
+  {
+    "role": "model",
+    "text": "नमस्ते! मुझे याद रखने के लिए शुक्रिया। कहो, आज तुम्हारे लिए क्या कर सकता हूँ?"
+  },
+  {
+    "role": "user",
+    "text": "altol Aaj Ka Mausam ka tapman kya hai aur"
+  },
+  {
+    "role": "model",
+    "text": "Delhi ka abhi mausam Patchy rain nearby hai aur temperature 18 degree Celsius hai."
+  },
+  {
+    "role": "user",
+    "text": "theek hai alt bye Milte"
+  },
+  {
+    "role": "model",
+    "text": "अलविदा! अपना ध्यान रखना। जब भी जरूरत हो, मुझे याद करना।"
+  },
+  {
+    "role": "user",
+    "text": "Ultra chalo"
+  },
+  {
+    "role": "model",
+    "text": "चलो, फिर मिलते हैं! अपना ख्याल रखना।"
+  },
+  {
+    "role": "user",
+    "text": "okay bye"
+  },
+  {
+    "role": "model",
+    "text": "अलविदा! फिर बात होगी।"
+  },
+  {
+    "role": "user",
+    "text": "theek hai altron chalo bye Milte"
+  },
+  {
+    "role": "model",
+    "text": "अलविदा! जब भी ज़रूरत हो, मैं यहीं हूँ।"
+  }
+]
