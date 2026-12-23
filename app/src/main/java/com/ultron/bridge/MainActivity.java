@@ -26,7 +26,7 @@ public class MainActivity extends Activity {
             }
         }
         if (Build.VERSION.SDK_INT >= 30 && !Environment.isExternalStorageManager()) {
-            startActivity(new Intent(Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_DIR, Uri.parse("package:" + getPackageName())));
+            startActivity(new Intent(Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION, Uri.parse("package:" + getPackageName())));
         }
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             startForegroundService(new Intent(this, UltronService.class));
